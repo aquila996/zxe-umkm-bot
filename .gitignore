@@ -1,0 +1,10 @@
+# projek zxe-umkm-bot
+
+# Rahasia / Token Bot
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
