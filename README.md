@@ -1,6 +1,6 @@
 # zxe-umkm-bot
 
-Aquila Naan Muhammmad(Lead & GitHub):
+Aquila Naan Muhammad(Lead & GitHub):
 Membuat repositori GitHub tim ZXE dan membuat struktur folder docs/.
 Memimpin koordinasi pemilihan mitra dan mengatur jadwal kunjungan/observasi.
 Meng-upload/me-merge kedua file PDF hasil kerja tim ke branch utama (main).
